@@ -1,0 +1,27 @@
+# OdooDemoVoiceStudio - Requirements
+# Core GUI
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# Audio Processing
+soundfile>=0.12.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+scipy>=1.11.0
+
+# TTS Engines (install based on your needs)
+# Primary: cairo-tts (Egyptian Arabic optimized)
+# cairo-tts>=0.1.0  # Uncomment when available on PyPI, or install from source
+
+# Secondary: Coqui TTS with XTTS-v2 support
+TTS>=0.22.0
+
+# PyTorch (CPU version by default, GPU users should install separately)
+# For CPU: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+# For CUDA: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Utilities
+pydub>=0.25.1
+librosa>=0.10.0

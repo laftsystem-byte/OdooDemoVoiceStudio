@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "text": "أهلاً بيكم في شرح موديول المبيعات في Odoo",
+    "start_sec": 0.0,
+    "end_sec": 5.0,
+    "duration_sec": 5.0,
+    "audio_path": "workspace/projects/odoo_demo_test2/segments/segment_1.wav",
+    "is_generated": true,
+    "generation_status": "done",
+    "error_message": null
+  },
+  {
+    "id": "2",
+    "text": "أول حاجة هنفتح صفحة الـ POS ونشوف الـ products",
+    "start_sec": 5.0,
+    "end_sec": 12.0,
+    "duration_sec": 7.0,
+    "audio_path": "workspace/projects/odoo_demo_test2/segments/segment_2.wav",
+    "is_generated": true,
+    "generation_status": "done",
+    "error_message": null
+  },
+  {
+    "id": "3",
+    "text": "دلوقتي هنضيف Invoice جديدة ونشوف الـ Workflow",
+    "start_sec": 12.0,
+    "end_sec": 18.0,
+    "duration_sec": 6.0,
+    "audio_path": "workspace/projects/odoo_demo_test2/segments/segment_3.wav",
+    "is_generated": true,
+    "generation_status": "done",
+    "error_message": null
+  },
+  {
+    "id": "4",
+    "text": "وفي الآخر هنعمل Export للـ Report",
+    "start_sec": 18.0,
+    "end_sec": 25.0,
+    "duration_sec": 7.0,
+    "audio_path": "workspace/projects/odoo_demo_test2/segments/segment_4.wav",
+    "is_generated": true,
+    "generation_status": "done",
+    "error_message": null
+  }
+]

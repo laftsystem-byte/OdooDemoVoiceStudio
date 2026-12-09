@@ -1,0 +1,17 @@
+{
+  "tts_engine": "xtts_v2",
+  "use_gpu": false,
+  "reference_voice_path": "",
+  "reference_voice_sample_rate": 24000,
+  "output_sample_rate": 24000,
+  "audio_format": "wav",
+  "timing_mode": "pad_or_trim",
+  "tempo_min": 0.85,
+  "tempo_max": 1.25,
+  "ffmpeg_path": "/usr/bin/ffmpeg",
+  "last_project_dir": "",
+  "last_video_path": "",
+  "theme": "dark",
+  "window_width": 1400,
+  "window_height": 900
+}
